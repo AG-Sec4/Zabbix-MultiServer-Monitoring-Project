@@ -10,6 +10,16 @@ This project documents the full setup of an enterprise-grade Zabbix monitoring p
 - Document every step with screenshots and commands  
 - Provide a full GitHub-quality guide showing real hands-on experience  
 
-## Status
-Project initialized — Zabbix Server installation in progress.
+## Zabbix Server Installation
+
+This section will document the full setup of the Zabbix Server on Ubuntu, including:
+- Repository setup
+- Database configuration
+- Zabbix Server + Frontend installation
+- Service configuration
+- Initial login and UI configuration
+
+All steps will include commands and screenshots saved in `docs/server-setup/`.
+
+(Setup in progress...)
 
